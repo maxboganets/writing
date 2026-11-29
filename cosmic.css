@@ -90,8 +90,12 @@ footer { font-size: .8125rem; }
   .portrait { background: transparent; }
 }
 
-/* Contact links share a row and wrap on narrow screens. */
-#contact-details { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 16px 32px; }
-#contact-details .contact-link { display: inline-flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 1rem; line-height: 1.5; text-decoration: none; }
-#contact-details .contact-link .icon { width: 20px; height: 20px; color: var(--accent); }
-#contact-details .contact-link:hover span { text-decoration: underline; text-underline-offset: 5px; }
+/* Contact details */
+#contact-details { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 28px; }
+#contact-details .contact-link { display: inline-flex; align-items: center; gap: 12px; padding: 6px 0; font-size: 1rem; line-height: 1.5; color: var(--ink); text-decoration: none; border: 0; white-space: nowrap; }
+#contact-details .contact-link .icon { width: 16px; height: 16px; color: var(--accent); }
+#contact-details .contact-link:hover { color: var(--accent); }
+#contact-details .contact-link span { text-decoration: none; }
+@media (max-width: 900px) {
+  #contact-details { flex-wrap: wrap; gap: 12px 28px; }
+}
