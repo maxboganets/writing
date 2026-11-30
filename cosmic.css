@@ -99,3 +99,16 @@ footer { font-size: .8125rem; }
 @media (max-width: 900px) {
   #contact-details { flex-wrap: wrap; gap: 12px 28px; }
 }
+
+/* Personal notes sit apart from story descriptions. */
+.news-entry .author-note {
+  max-width: 580px;
+  margin: 20px 0 0;
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: .875rem;
+  font-style: italic;
+  line-height: 1.75;
+  color: var(--muted);
+}
